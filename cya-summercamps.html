@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CYA Soccer — Summer Camps 2026</title>
+<title>CYA Soccer | Summer Camps</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Spartan:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -106,6 +106,12 @@
     .content{ padding:44px 20px 20px; }
     .resource-row{ flex-direction:column; align-items:flex-start; gap:10px; }
   }
+
+  /* Fill the Wix frame, and sit slightly shorter on desktop so no inner scrollbar appears */
+  body{ min-height:100vh; display:flex; flex-direction:column; }
+  body > *{ width:100%; }
+  body > .cta-block{ margin-top:auto; }
+  @media (min-width:641px){ .hero{ padding-top:58px; padding-bottom:46px; } .cta-block{ padding-top:40px; padding-bottom:40px; } }
 </style>
 </head>
 <body>
@@ -121,8 +127,8 @@
 
 <section class="hero">
   <span class="eyebrow">CYA Recreational Soccer</span>
-  <h1 class="division-title">Summer Camps 2026</h1>
-  <p class="sub">High-energy skill-building weeks at Sully Highlands Park, powered by Virginia Valor FC.</p>
+  <h1 class="division-title">Summer Camps</h1>
+  <p class="sub">Summer 2027 dates and registration will be posted here.</p>
 </section>
 
 <div class="content">
@@ -132,11 +138,9 @@
     <p>Summer is the perfect time for players to develop their skills, stay active, and have fun on the field. Valor Summer Soccer Camps provide high-quality training, engaging game play, and a positive environment that helps players grow in confidence and ability. Camps feature professional coaching, skill-focused sessions, fun competitions, and team-based activities for players of all levels.</p>
   </div>
 
-  <div class="resource-list" style="margin-bottom:44px;">
-    <a class="resource-row" href="https://playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS04NzYtMTc3NDE5MDY0NXxCZmJ5UDRHN2ZOdTJvZnJoVGFqNjRkeFJ3ZEhlWnViWHRRNkhxd2luYkt3PQ==&program_id=85707" target="_blank" rel="noopener">
-        <div><div class="label">Register For Camp</div><div class="sub">PlayMetrics</div></div>
-        <span class="go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H9M17 7V15"/></svg></span>
-      </a>
+  <div class="section-block">
+    <h2>Summer 2027</h2>
+    <p>Our 2026 camps have wrapped up. Dates, pricing, and registration for summer 2027 will be added to this page when they are set.</p>
   </div>
 
   <div class="section-block">
@@ -146,31 +150,6 @@
     <strong>Engaging Games &amp; Competitions:</strong> small-sided games and challenges that build creativity, confidence, and sportsmanship<br>
     <strong>Fitness &amp; Conditioning:</strong> age-appropriate activities that keep players active and match-ready<br>
     <strong>Team Building:</strong> leadership, communication, and teamwork in every session</p>
-  </div>
-
-  <div class="section-block">
-    <h2>Camp Location</h2>
-    <p>All camps are held at Sully Highlands Park, 13808 Wall Road, Herndon, VA 20171.</p>
-  </div>
-
-  <div class="section-block">
-    <h2>2026 Summer Camp Schedule</h2>
-    <p><strong>July 13&ndash;16: World Cup Camp</strong><br>
-    Tournament-style play inspired by international competition, with team challenges and game-based learning.</p>
-    <p><strong>July 20&ndash;23: Complete Player Camp</strong><br>
-    Develop well-rounded technical and tactical skills across every area of the game.</p>
-    <p><strong>July 27&ndash;30: Striking &amp; Finishing Camp</strong><br>
-    A high-intensity camp built to sharpen the art of scoring, developing confident, composed attackers who can finish under pressure.</p>
-    <p><strong>July 27&ndash;30: Goalkeeping Camp</strong><br>
-    Specialized training all week for goalkeepers, working closely with one of Valor&rsquo;s Goalkeeper Directors. Runs alongside Striking &amp; Finishing the same week.</p>
-  </div>
-
-  <div class="section-block">
-    <h2>Pricing</h2>
-    <p><strong>Early Bird</strong> (through May 15): Half Day $240 &middot; Full Day $340</p>
-    <p><strong>Regular</strong> (after May 15): Half Day $265 &middot; Full Day $365</p>
-    <p><strong>Late</strong> (starting May 16): Half Day $290 &middot; Full Day $390</p>
-    <p style="color:var(--purple-700); font-weight:700;">Early Bird discount ends May 16.</p>
   </div>
 
   <div class="section-block">
@@ -186,14 +165,6 @@
     <p>Water, extra is encouraged &middot; a packed lunch for full-day campers &middot; soccer cleats, shin guards, and a ball</p>
   </div>
 
-  <div class="section-block">
-    <h2>Sample Daily Schedule</h2>
-    <p><strong>Morning</strong><br>
-    9:00 Drop-off &amp; warm-up games &middot; 9:30 technical session #1 &middot; 10:15 snack &amp; water break &middot; 10:30 technical session #2 &amp; competitions &middot; 11:00 small-sided games / scrimmages &middot; 12:00 end of half-day camp / lunch for full-day campers</p>
-    <p><strong>Afternoon</strong> (full day only)<br>
-    1:00 afternoon technical session &middot; 1:45 snack &amp; water break &middot; 2:00 fun team competitions &middot; 2:20 afternoon scrimmages &middot; 3:00 pick-up</p>
-  </div>
-
   <div class="resource-list">
     <a class="resource-row" href="https://www.virginiavalorfc.org/summercamprefundpolicy" target="_blank" rel="noopener">
         <div><div class="label">Summer Camp Refund Policy</div><div class="sub">Virginia Valor FC</div></div>
@@ -201,15 +172,13 @@
       </a>
   </div>
 
-  <p style="font-size:13px; color:#8a7a97; font-style:italic; margin-top:20px;">Spots are limited and camps are expected to fill quickly. Register early to lock in Early Bird pricing.</p>
-
 </div>
 
 <div class="cta-block">
   <div class="wrap">
     <h3>Ready To Register?</h3>
-    <p>Fall registration is open now, find your division and get on a team.</p>
-    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Fall Soccer</a>
+    <p>Spring registration is open through February 28. Join a team today.</p>
+    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Spring Soccer</a>
   </div>
 </div>
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CYA Soccer — Juniors</title>
+<title>CYA Soccer | Juniors</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Spartan:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -147,6 +147,7 @@
     letter-spacing:.03em; text-transform:uppercase; padding:14px 30px; border-radius:4px;
     transition:opacity .15s;
   }
+  .cta-link{ color:#FFFFFF; text-decoration:underline; text-underline-offset:3px; }
   .cta-btn:hover{ opacity:.85; }
 
   @media (max-width:640px){
@@ -167,6 +168,12 @@
   }
 
 
+
+  /* Fill the Wix frame, and sit slightly shorter on desktop so no inner scrollbar appears */
+  body{ min-height:100vh; display:flex; flex-direction:column; }
+  body > *{ width:100%; }
+  body > .cta-block{ margin-top:auto; }
+  @media (min-width:641px){ .hero{ padding-top:58px; padding-bottom:46px; } .cta-block{ padding-top:40px; padding-bottom:40px; } }
 </style>
 </head>
 <body>
@@ -176,7 +183,7 @@
   <div class="wrap">
     <a href="https://www.cyasoccer.org" target="_top">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-      All Divisions
+      Home
     </a>
   </div>
 </div>
@@ -188,10 +195,10 @@
   <p class="birth-line">For players born Aug 2014 &ndash; Jul 2018</p>
   <div class="meta-row">
     <span class="meta-item">U11&ndash;U12 Plays NCSL Recreational</span>
-<span class="meta-item">Games Begin: September 12, 2026</span>
+<span class="meta-item">Spring 2027 Start Date: Coming Soon</span>
 <span class="meta-item">7&ndash;8 Weeks &middot; Saturdays</span>
 <span class="meta-item">Location: Chantilly Area</span>
-<span class="meta-item">Cost: $185 (Fall 2026 rate)</span>
+<span class="meta-item">Cost: $185 (Spring 2027 rate)</span>
   </div>
 </section>
 
@@ -216,11 +223,11 @@
     <div class="detail-grid">
       <div class="detail-item"><span class="label">League</span><span class="value">U9&ndash;U10 in-house CYA league &middot; U11&ndash;U12 NCSL Recreational league</span></div>
 <div class="detail-item"><span class="label">Season Length</span><span class="value">7&ndash;8 weeks</span></div>
-<div class="detail-item"><span class="label">Training May Begin</span><span class="value">TBD for Fall 2026</span></div>
-<div class="detail-item"><span class="label">Games Begin</span><span class="value">September 12, 2026</span></div>
+<div class="detail-item"><span class="label">Training May Begin</span><span class="value">To be announced for Spring 2027</span></div>
+<div class="detail-item"><span class="label">Games Begin</span><span class="value">Spring 2027 date to be announced</span></div>
 <div class="detail-item"><span class="label">Practice Frequency</span><span class="value">2x/week</span></div>
 <div class="detail-item"><span class="label">Games</span><span class="value">Saturdays, Chantilly area</span></div>
-<div class="detail-item"><span class="label">Cost</span><span class="value">$185 (Fall 2026 rate)</span></div>
+<div class="detail-item"><span class="label">Cost</span><span class="value">$185 (Spring 2027 rate)</span></div>
 <div class="detail-item"><span class="label">Coaching</span><span class="value">Parent volunteers, guided by CYA staff coaches</span></div>
 
     </div>
@@ -240,7 +247,7 @@
 <div class="cta-block">
   <div class="wrap">
     <h3>Ready to register?</h3>
-    <p>Registration questions go to registrar@chantillyyouth.org, or call 703-376-8337.</p>
+    <p>Spring registration is open through February 28. Questions? Email <a class="cta-link" href="mailto:registrar@chantillyyouth.org">registrar@chantillyyouth.org</a> or call <a class="cta-link" href="tel:7033768337">703-376-8337</a>.</p>
     <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register Now</a>
   </div>
 </div>

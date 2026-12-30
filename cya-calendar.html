@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CYA Soccer — Fall 2026 Calendar</title>
+<title>CYA Soccer | Spring 2027 Calendar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Spartan:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -89,6 +89,12 @@
     .content{ padding:44px 20px 20px; }
     .date-row{ flex-direction:column; gap:4px; }
   }
+
+  /* Fill the Wix frame, and sit slightly shorter on desktop so no inner scrollbar appears */
+  body{ min-height:100vh; display:flex; flex-direction:column; }
+  body > *{ width:100%; }
+  body > .cta-block{ margin-top:auto; }
+  @media (min-width:641px){ .hero{ padding-top:58px; padding-bottom:46px; } .cta-block{ padding-top:40px; padding-bottom:40px; } }
 </style>
 </head>
 <body>
@@ -104,16 +110,16 @@
 
 <section class="hero">
   <span class="eyebrow">CYA Recreational Soccer</span>
-  <h1 class="division-title">Fall 2026 Calendar</h1>
-  <p class="sub">Key dates, jersey info, and game days for the season.</p>
+  <h1 class="division-title">Spring 2027 Calendar</h1>
+  <p class="sub">Registration dates, jersey info, and season details.</p>
 </section>
 
 <div class="content">
 
   <div class="notice">
     <p><strong>New jersey cycle as of Fall 2025:</strong> jerseys are included in your registration fee at no additional cost. Jersey numbers are assigned, players and parents can&rsquo;t choose a number.</p>
-    <p>If your player&rsquo;s jersey from Spring 2026 still fits, there&rsquo;s no need to pick up a new one for Fall 2026.</p>
-    <p>Players with an <strong>Active</strong> registration status should hear from their coach the week of August 30, if not before. This depends on volunteer coach registration, so timing can vary. Players with a <strong>Pending</strong> status are not eligible to practice or play.</p>
+    <p>If your player&rsquo;s jersey from Fall 2026 still fits, there&rsquo;s no need to pick up a new one for Spring 2027.</p>
+    <p>Players with an <strong>Active</strong> registration status will hear from their coach once rosters are final. Rosters typically go out to coaches about two weeks before the season starts, and timing depends on volunteer coach registration. Players with a <strong>Pending</strong> status are not eligible to practice or play.</p>
   </div>
 
   <div class="section-block">
@@ -122,9 +128,8 @@
       <h3>The Fieldhouse</h3>
       <div class="addr">14810 Murdock Street, Chantilly, VA 20151</div>
       <div class="hours">
-        <strong>Monday&ndash;Friday:</strong> 6:00 AM &ndash; 9:00 PM<br>
-        <strong>Saturday:</strong> 9:00 AM &ndash; 2:00 PM<br>
-        <strong>Sunday:</strong> 9:00 AM &ndash; 4:00 PM
+        <strong>Monday through Friday:</strong> 9:00 AM &ndash; 9:00 PM<br>
+        <strong>Saturday and Sunday:</strong> 9:00 AM &ndash; 3:00 PM
       </div>
     </div>
   </div>
@@ -132,45 +137,25 @@
   <div class="section-block">
     <h2>Key Dates</h2>
     <div class="date-list">
-      <div class="date-row"><span class="date">7/26</span><span class="detail">Late registration begins, +$25</span></div>
-      <div class="date-row"><span class="date">8/24</span><span class="detail">Team training can begin (won&rsquo;t apply to all teams)</span></div>
-      <div class="date-row"><span class="date">9/9</span><span class="detail">U7/U8 Girls Academy begins, Wednesdays</span></div>
-      <div class="date-row"><span class="date">9/11</span><span class="detail">U7/U8 Boys Academy begins, Fridays</span></div>
-      <div class="date-row"><span class="date">9/12</span><span class="detail">Opening weekend of games</span></div>
-      <div class="date-row"><span class="date">9/26</span><span class="detail">Picture Day, U4&ndash;U7</span></div>
-      <div class="date-row"><span class="date">10/17</span><span class="detail">Picture Day, U8&ndash;U10</span></div>
+      <div class="date-row"><span class="date">12/10</span><span class="detail">Spring registration opened</span></div>
+      <div class="date-row"><span class="date">2/28</span><span class="detail">Last day of regular registration, closes at midnight</span></div>
+      <div class="date-row"><span class="date">3/1</span><span class="detail">Late registration begins, +$25</span></div>
     </div>
   </div>
 
   <div class="section-block">
-    <h2>Game Days</h2>
-    <div class="pill-grid">
-      <span class="pill">Sept 12</span>
-      <span class="pill">Sept 19</span>
-      <span class="pill">Sept 26</span>
-      <span class="pill">Oct 3</span>
-      <span class="pill">Oct 17</span>
-      <span class="pill">Oct 24</span>
-      <span class="pill">Oct 31</span>
-      <span class="pill">Nov 7</span>
-      <span class="pill">Nov 14</span>
+    <h2>Registration Fees</h2>
+    <div class="date-list">
+      <div class="date-row"><span class="date">$165</span><span class="detail">Bantams, U4&ndash;U6</span></div>
+      <div class="date-row"><span class="date">$185</span><span class="detail">Academy, U7&ndash;U8</span></div>
+      <div class="date-row"><span class="date">$185</span><span class="detail">Juniors and Seniors, U9&ndash;U19</span></div>
     </div>
+    <p style="margin-top:14px;">Fees include the $12 Fairfax County user fee. Players who live outside Fairfax County pay an additional $75.</p>
   </div>
 
   <div class="section-block">
-    <h2>Reserved Rain Dates</h2>
-    <div class="pill-grid">
-      <span class="pill rain">Nov 8</span>
-      <span class="pill rain">Nov 15</span>
-    </div>
-  </div>
-
-  <div class="section-block">
-    <h2>Holidays &mdash; No Games</h2>
-    <div class="pill-grid">
-      <span class="pill holiday">Labor Day, Sept 7</span>
-      <span class="pill holiday">Columbus Day, Oct 12</span>
-    </div>
+    <h2>Season Schedule</h2>
+    <p>Games are on Saturdays, and the season runs 7&ndash;8 weeks. Opening weekend, U7&ndash;U8 Academy nights, Picture Day, and rain dates will be posted here once the spring schedule is set.</p>
   </div>
 
 </div>
@@ -178,8 +163,8 @@
 <div class="cta-block">
   <div class="wrap">
     <h3>Ready To Register?</h3>
-    <p>Fall registration is open now, find your division and get on a team.</p>
-    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Fall Soccer</a>
+    <p>Spring registration is open through February 28. Join a team today.</p>
+    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Spring Soccer</a>
   </div>
 </div>
 

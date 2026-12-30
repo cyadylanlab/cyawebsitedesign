@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CYA Soccer — FAQs</title>
+<title>CYA Soccer | FAQs</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Spartan:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -138,6 +138,7 @@
     letter-spacing:.03em; text-transform:uppercase; padding:14px 30px; border-radius:4px;
     transition:opacity .15s; text-decoration:none;
   }
+  .cta-link{ color:#FFFFFF; text-decoration:underline; text-underline-offset:3px; }
   .cta-btn:hover{ opacity:.85; }
 
   @media (max-width:640px){
@@ -147,6 +148,12 @@
     .notice{ margin-bottom:40px; padding:20px; }
     .faq-category{ margin-bottom:40px; }
   }
+
+  /* Fill the Wix frame, and sit slightly shorter on desktop so no inner scrollbar appears */
+  body{ min-height:100vh; display:flex; flex-direction:column; }
+  body > *{ width:100%; }
+  body > .cta-block{ margin-top:auto; }
+  @media (min-width:641px){ .hero{ padding-top:58px; padding-bottom:46px; } .cta-block{ padding-top:40px; padding-bottom:40px; } }
 </style>
 </head>
 <body>
@@ -184,7 +191,7 @@
   <div class="notice">
     <h2>2026&ndash;27 Age Group Changes</h2>
     <p>Starting with the 2026&ndash;27 season, CYA Soccer and every governing body we play under (USYS, AYSO, US Club Soccer, and VYSA) are switching to an August 1 through July 31 age-group cycle, the same system used before 2017. This affects recreational and travel players alike.</p>
-    <p>For the exact birth-date range for your child's age group, <a class="table-link" href="https://www.cyasoccer.org" target="_top">see the age groups on our division pages</a>.</p>
+    <p>For the exact birth-date range for your child's age group, see the division pages: <a class="table-link" href="https://www.cyasoccer.org/u4-u6bantams" target="_top">Bantams</a>, <a class="table-link" href="https://www.cyasoccer.org/u7-u8academy" target="_top">Academy</a>, <a class="table-link" href="https://www.cyasoccer.org/u9-u12juniors" target="_top">Juniors</a>, and <a class="table-link" href="https://www.cyasoccer.org/u13-u19seniors" target="_top">Seniors</a>.</p>
   </div>
 
   <div class="faq-category" id="age-changes">
@@ -255,7 +262,7 @@
     <details class="faq-item">
       <summary>How are the age groups organized?<span class="icon"></span></summary>
       <div class="faq-answer">
-        <p>Age groups are based on birth year and Virginia Youth Soccer Association guidelines. The four divisions are Bantams (U4&ndash;U6), Academy (U7&ndash;U8), Juniors (U9&ndash;U12), and Seniors (U13&ndash;U19).</p>
+        <p>Age groups run on an August 1 through July 31 cycle and follow Virginia Youth Soccer Association guidelines. The four divisions are Bantams (U4&ndash;U6), Academy (U7&ndash;U8), Juniors (U9&ndash;U12), and Seniors (U13&ndash;U19).</p>
       </div>
     </details>
 
@@ -295,7 +302,7 @@
     <details class="faq-item">
       <summary>How many players are on each team?<span class="icon"></span></summary>
       <div class="faq-answer">
-        <p>U4&ndash;U6 plays 2v2 (no goalkeepers). U7 plays 3v3, and U8 plays 4v4 (no goalkeepers for either). U9&ndash;U10 plays 7v7 with goalkeepers. U11&ndash;U12 plays 9v9. U13&ndash;U19 plays 11v11. Small-sided play is mandated by the Virginia Youth Soccer Association and strongly supported by CYA.</p>
+        <p>U4 and U5 play 2v2, U6 and U7 play 3v3, and U8 plays 4v4, all without goalkeepers. U9&ndash;U10 plays 7v7 with goalkeepers. U11&ndash;U12 plays 9v9. U13&ndash;U19 plays 11v11. Small-sided play is mandated by the Virginia Youth Soccer Association and strongly supported by CYA.</p>
       </div>
     </details>
 
@@ -331,8 +338,9 @@
     <details class="faq-item">
       <summary>Can I get a refund?<span class="icon"></span></summary>
       <div class="faq-answer">
-        <p>Registration fees are non-refundable as a general policy. Exceptions may be made at the Sport Coordinator's discretion for reasons like injury before the season starts, moving out of the area, or making a high school team. Fees (including late and service fees) are refunded if CYA doesn't field a team or sport, or if a player's status is still Waitlist after the season starts.</p>
-        <p>No refunds are issued for cancellations due to weather or other circumstances outside our control.</p>
+        <p>Yes, during regular registration, which runs through February 28 for Spring 2027. You'll get a full refund less a $5 system fee. If your player has already been assigned to a team, the $35 CYA admin fee is also withheld.</p>
+        <p>Once late registration begins, refunds need the Sport Coordinator's approval and late fees are non-refundable. If CYA doesn't field a team, or your player is still on the Waitlist after the season starts, your fees are refunded.</p>
+        <p>No refunds are issued for cancellations due to weather or other circumstances outside our control. The final date to request a spring refund is June 30. See the full <a href="https://www.cyasoccer.org/cyarefundpolicy" target="_top">refund policy</a>.</p>
       </div>
     </details>
 
@@ -470,8 +478,8 @@
 <div class="cta-block">
   <div class="wrap">
     <h3>Still Have Questions?</h3>
-    <p>Registration questions go to registrar@chantillyyouth.org, or call 703-376-8337.</p>
-    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Fall Soccer</a>
+    <p>Registration questions go to <a class="cta-link" href="mailto:registrar@chantillyyouth.org">registrar@chantillyyouth.org</a> or call <a class="cta-link" href="tel:7033768337">703-376-8337</a>.</p>
+    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Spring Soccer</a>
   </div>
 </div>
 

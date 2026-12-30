@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CYA Soccer — Kickin' Memories</title>
+<title>CYA Soccer | Kickin' Memories</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Spartan:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -74,6 +74,12 @@
     .photo-grid{ grid-template-columns:repeat(2, 1fr); gap:8px; }
     .lightbox .nav{ width:42px; height:42px; }
   }
+
+  /* Fill the Wix frame, and sit slightly shorter on desktop so no inner scrollbar appears */
+  body{ min-height:100vh; display:flex; flex-direction:column; }
+  body > *{ width:100%; }
+  body > .cta-block{ margin-top:auto; }
+  @media (min-width:641px){ .hero{ padding-top:58px; padding-bottom:46px; } .cta-block{ padding-top:40px; padding-bottom:40px; } }
 </style>
 </head>
 <body>
@@ -95,25 +101,25 @@
 
 <div class="gallery">
   <div class="photo-grid">
-    <div class="photo" onclick="openLightbox(0)"><img src="https://static.wixstatic.com/media/1df62c_5664ad8fe9e54652a4a791cbd410f9ab~mv2.png" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(1)"><img src="https://static.wixstatic.com/media/1df62c_8593d046d30148269cd4066baeb156f2~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(2)"><img src="https://static.wixstatic.com/media/1df62c_628a353071c444f5818e8a7216f54259~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(3)"><img src="https://static.wixstatic.com/media/1df62c_8b8a8e50f8e349548e10cf39808658a8~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(4)"><img src="https://static.wixstatic.com/media/1df62c_bb77f7e9105e4bda9ef0025fa24d4fc2~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(5)"><img src="https://static.wixstatic.com/media/1df62c_d55f778268764a66a24b0e82545ca167~mv2.png" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(6)"><img src="https://static.wixstatic.com/media/1df62c_24a4700a326b43269a15c78ec778af09~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(7)"><img src="https://static.wixstatic.com/media/1df62c_8806a5a8025a43bdab0aa2af16c88951~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(8)"><img src="https://static.wixstatic.com/media/1df62c_360a279c990f4830985eb83623ffc73a~mv2.png" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(9)"><img src="https://static.wixstatic.com/media/1df62c_2a282565a41d4ad683a9cea1de1c3897~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(10)"><img src="https://static.wixstatic.com/media/1df62c_bb041c451aa14e30a51002f0c08d2e01~mv2.png" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(11)"><img src="https://static.wixstatic.com/media/1df62c_8ea1b7ca4e2b446498230d3fd8aa7a86~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(12)"><img src="https://static.wixstatic.com/media/1df62c_3c4bf9d3be3e46968c78bd8710fcc9fe~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(13)"><img src="https://static.wixstatic.com/media/1df62c_2aaae5667d6e4bc8a480c81aba315c18~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(14)"><img src="https://static.wixstatic.com/media/1df62c_2b7aa5a3f3cd48e7aaf0d4b5cfad2348~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(15)"><img src="https://static.wixstatic.com/media/1df62c_92578e0f4d4f40d5a46cd118eb65e506~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(16)"><img src="https://static.wixstatic.com/media/1df62c_c6040f45f53d4fb58f92cfc68c901a3c~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(17)"><img src="https://static.wixstatic.com/media/1df62c_53830aa3b1014d48b57e05ff6da27610~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
-<div class="photo" onclick="openLightbox(18)"><img src="https://static.wixstatic.com/media/1df62c_451838c507294898bf3f73eeb2c54f49~mv2.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+    <div class="photo" onclick="openLightbox(0)"><img src="https://static.wixstatic.com/media/1df62c_5664ad8fe9e54652a4a791cbd410f9ab~mv2.png/v1/fill/w_640,h_640,al_c,q_80/photo.png" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(1)"><img src="https://static.wixstatic.com/media/1df62c_8593d046d30148269cd4066baeb156f2~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(2)"><img src="https://static.wixstatic.com/media/1df62c_628a353071c444f5818e8a7216f54259~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(3)"><img src="https://static.wixstatic.com/media/1df62c_8b8a8e50f8e349548e10cf39808658a8~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(4)"><img src="https://static.wixstatic.com/media/1df62c_bb77f7e9105e4bda9ef0025fa24d4fc2~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(5)"><img src="https://static.wixstatic.com/media/1df62c_d55f778268764a66a24b0e82545ca167~mv2.png/v1/fill/w_640,h_640,al_c,q_80/photo.png" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(6)"><img src="https://static.wixstatic.com/media/1df62c_24a4700a326b43269a15c78ec778af09~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(7)"><img src="https://static.wixstatic.com/media/1df62c_8806a5a8025a43bdab0aa2af16c88951~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(8)"><img src="https://static.wixstatic.com/media/1df62c_360a279c990f4830985eb83623ffc73a~mv2.png/v1/fill/w_640,h_640,al_c,q_80/photo.png" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(9)"><img src="https://static.wixstatic.com/media/1df62c_2a282565a41d4ad683a9cea1de1c3897~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(10)"><img src="https://static.wixstatic.com/media/1df62c_bb041c451aa14e30a51002f0c08d2e01~mv2.png/v1/fill/w_640,h_640,al_c,q_80/photo.png" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(11)"><img src="https://static.wixstatic.com/media/1df62c_8ea1b7ca4e2b446498230d3fd8aa7a86~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(12)"><img src="https://static.wixstatic.com/media/1df62c_3c4bf9d3be3e46968c78bd8710fcc9fe~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(13)"><img src="https://static.wixstatic.com/media/1df62c_2aaae5667d6e4bc8a480c81aba315c18~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(14)"><img src="https://static.wixstatic.com/media/1df62c_2b7aa5a3f3cd48e7aaf0d4b5cfad2348~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(15)"><img src="https://static.wixstatic.com/media/1df62c_92578e0f4d4f40d5a46cd118eb65e506~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(16)"><img src="https://static.wixstatic.com/media/1df62c_c6040f45f53d4fb58f92cfc68c901a3c~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(17)"><img src="https://static.wixstatic.com/media/1df62c_53830aa3b1014d48b57e05ff6da27610~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
+<div class="photo" onclick="openLightbox(18)"><img src="https://static.wixstatic.com/media/1df62c_451838c507294898bf3f73eeb2c54f49~mv2.jpg/v1/fill/w_640,h_640,al_c,q_80/photo.jpg" loading="lazy" alt="CYA Soccer photo"></div>
   </div>
 </div>
 
@@ -133,31 +139,31 @@
 <div class="cta-block">
   <div class="wrap">
     <h3>Ready To Register?</h3>
-    <p>Fall registration is open now, find your division and get on a team.</p>
-    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Fall Soccer</a>
+    <p>Spring registration is open through February 28. Join a team today.</p>
+    <a class="cta-btn" href="https://chantillyyouth.ottosport.ai/_registration" target="_blank" rel="noopener">Register For Spring Soccer</a>
   </div>
 </div>
 
 <script>
-  const photos = ["https://static.wixstatic.com/media/1df62c_5664ad8fe9e54652a4a791cbd410f9ab~mv2.png",
-"https://static.wixstatic.com/media/1df62c_8593d046d30148269cd4066baeb156f2~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_628a353071c444f5818e8a7216f54259~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_8b8a8e50f8e349548e10cf39808658a8~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_bb77f7e9105e4bda9ef0025fa24d4fc2~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_d55f778268764a66a24b0e82545ca167~mv2.png",
-"https://static.wixstatic.com/media/1df62c_24a4700a326b43269a15c78ec778af09~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_8806a5a8025a43bdab0aa2af16c88951~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_360a279c990f4830985eb83623ffc73a~mv2.png",
-"https://static.wixstatic.com/media/1df62c_2a282565a41d4ad683a9cea1de1c3897~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_bb041c451aa14e30a51002f0c08d2e01~mv2.png",
-"https://static.wixstatic.com/media/1df62c_8ea1b7ca4e2b446498230d3fd8aa7a86~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_3c4bf9d3be3e46968c78bd8710fcc9fe~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_2aaae5667d6e4bc8a480c81aba315c18~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_2b7aa5a3f3cd48e7aaf0d4b5cfad2348~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_92578e0f4d4f40d5a46cd118eb65e506~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_c6040f45f53d4fb58f92cfc68c901a3c~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_53830aa3b1014d48b57e05ff6da27610~mv2.jpg",
-"https://static.wixstatic.com/media/1df62c_451838c507294898bf3f73eeb2c54f49~mv2.jpg"];
+  const photos = ["https://static.wixstatic.com/media/1df62c_5664ad8fe9e54652a4a791cbd410f9ab~mv2.png/v1/fit/w_1600,h_1600,q_85/photo.png",
+"https://static.wixstatic.com/media/1df62c_8593d046d30148269cd4066baeb156f2~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_628a353071c444f5818e8a7216f54259~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_8b8a8e50f8e349548e10cf39808658a8~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_bb77f7e9105e4bda9ef0025fa24d4fc2~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_d55f778268764a66a24b0e82545ca167~mv2.png/v1/fit/w_1600,h_1600,q_85/photo.png",
+"https://static.wixstatic.com/media/1df62c_24a4700a326b43269a15c78ec778af09~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_8806a5a8025a43bdab0aa2af16c88951~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_360a279c990f4830985eb83623ffc73a~mv2.png/v1/fit/w_1600,h_1600,q_85/photo.png",
+"https://static.wixstatic.com/media/1df62c_2a282565a41d4ad683a9cea1de1c3897~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_bb041c451aa14e30a51002f0c08d2e01~mv2.png/v1/fit/w_1600,h_1600,q_85/photo.png",
+"https://static.wixstatic.com/media/1df62c_8ea1b7ca4e2b446498230d3fd8aa7a86~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_3c4bf9d3be3e46968c78bd8710fcc9fe~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_2aaae5667d6e4bc8a480c81aba315c18~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_2b7aa5a3f3cd48e7aaf0d4b5cfad2348~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_92578e0f4d4f40d5a46cd118eb65e506~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_c6040f45f53d4fb58f92cfc68c901a3c~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_53830aa3b1014d48b57e05ff6da27610~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg",
+"https://static.wixstatic.com/media/1df62c_451838c507294898bf3f73eeb2c54f49~mv2.jpg/v1/fit/w_1600,h_1600,q_85/photo.jpg"];
   let current = 0;
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightboxImg');
